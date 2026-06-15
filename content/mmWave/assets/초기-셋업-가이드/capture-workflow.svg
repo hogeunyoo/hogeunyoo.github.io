@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">First raw ADC capture workflow</title>
+  <desc id="desc">A workflow diagram showing the first capture sequence from hardware check to saved bin file.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8fafc}.title{font:700 24px Arial,sans-serif;fill:#102a43}.step{fill:#fff;stroke:#334e68;stroke-width:2;rx:12}.done{fill:#e8f5e9;stroke:#2e7d32;stroke-width:2;rx:12}.h{font:700 18px Arial,sans-serif;fill:#102a43}.t{font:14px Arial,sans-serif;fill:#486581}.line{fill:none;stroke:#334e68;stroke-width:3}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2,2 L10,6 L2,10 Z" fill="#334e68"/></marker>
+  </defs>
+  <rect class="bg" width="1100" height="500"/>
+  <text class="title" x="40" y="55">Figure 4. First raw ADC capture workflow in mmWave Studio</text>
+  <g transform="translate(60 105)">
+    <rect class="step" x="0" y="0" width="190" height="95"/><text class="h" x="30" y="35">1. Hardware</text><text class="t" x="24" y="62">Power, USB, Ethernet,</text><text class="t" x="24" y="80">Samtec cable, switches</text>
+    <rect class="step" x="250" y="0" width="190" height="95"/><text class="h" x="288" y="35">2. Connect</text><text class="t" x="274" y="62">Open mmWave Studio</text><text class="t" x="274" y="80">and connect UART</text>
+    <rect class="step" x="500" y="0" width="190" height="95"/><text class="h" x="528" y="35">3. Firmware</text><text class="t" x="524" y="62">Load BSS/MSS or run</text><text class="t" x="524" y="80">the example script</text>
+    <rect class="step" x="750" y="0" width="190" height="95"/><text class="h" x="780" y="35">4. RF config</text><text class="t" x="774" y="62">Profile, chirp, frame,</text><text class="t" x="774" y="80">LVDS stream enabled</text>
+    <path class="line" d="M190 48 L250 48" marker-end="url(#arrow)"/><path class="line" d="M440 48 L500 48" marker-end="url(#arrow)"/><path class="line" d="M690 48 L750 48" marker-end="url(#arrow)"/>
+  </g>
+  <g transform="translate(60 275)">
+    <rect class="step" x="0" y="0" width="210" height="95"/><text class="h" x="28" y="35">5. DCA1000</text><text class="t" x="24" y="62">Connect, reset FPGA,</text><text class="t" x="24" y="80">configure record</text>
+    <rect class="step" x="285" y="0" width="210" height="95"/><text class="h" x="333" y="35">6. Record</text><text class="t" x="309" y="62">Start record, then</text><text class="t" x="309" y="80">start sensor frames</text>
+    <rect class="done" x="570" y="0" width="210" height="95"/><text class="h" x="614" y="35">7. Verify</text><text class="t" x="594" y="62">Confirm raw ADC .bin</text><text class="t" x="594" y="80">file size is consistent</text>
+    <path class="line" d="M210 48 L285 48" marker-end="url(#arrow)"/><path class="line" d="M495 48 L570 48" marker-end="url(#arrow)"/>
+  </g>
+  <text class="t" x="60" y="440">Source basis: TI DCA1000 Quick Start Guide (SPRUIK7) and mmWave Studio documentation linked from TI DCA1000EVM/MMWAVEICBOOST pages.</text>
+</svg>

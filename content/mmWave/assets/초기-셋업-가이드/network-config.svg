@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
+  <title id="title">DCA1000 default Ethernet configuration</title>
+  <desc id="desc">A network configuration figure showing PC IP address, DCA1000 FPGA IP address, and UDP ports.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8fafc}.title{font:700 24px Arial,sans-serif;fill:#102a43}.box{fill:#fff;stroke:#334e68;stroke-width:2;rx:12}.pc{fill:#e3f2fd;stroke:#1565c0;stroke-width:3;rx:12}.dca{fill:#fff3e0;stroke:#ef6c00;stroke-width:3;rx:12}.h{font:700 24px Arial,sans-serif;fill:#102a43}.t{font:20px Arial,sans-serif;fill:#243b53}.mono{font:700 24px Consolas,Monaco,monospace;fill:#102a43}.small{font:15px Arial,sans-serif;fill:#486581}.line{stroke:#334e68;stroke-width:5;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1100" height="470"/>
+  <text class="title" x="40" y="55">Figure 2. Default DCA1000 Ethernet configuration</text>
+  <rect class="pc" x="80" y="120" width="360" height="190"/>
+  <text class="h" x="170" y="168">Windows PC</text>
+  <text class="t" x="125" y="215">Static IPv4 address</text>
+  <text class="mono" x="125" y="255">192.168.33.30</text>
+  <text class="small" x="125" y="286">Subnet mask: 255.255.255.0</text>
+  <rect class="dca" x="660" y="120" width="360" height="190"/>
+  <text class="h" x="755" y="168">DCA1000EVM</text>
+  <text class="t" x="710" y="215">FPGA IPv4 address</text>
+  <text class="mono" x="710" y="255">192.168.33.180</text>
+  <text class="small" x="710" y="286">Config: UDP 4096, ADC data: UDP 4098</text>
+  <path class="line" d="M440 215 L660 215"/>
+  <text class="t" x="495" y="195">1Gbps Ethernet</text>
+  <rect class="box" x="180" y="355" width="740" height="60"/>
+  <text class="small" x="220" y="392">Source: TI DCA1000EVM Data Capture Card User's Guide (SPRUIJ4), Ethernet configuration defaults table.</text>
+</svg>
